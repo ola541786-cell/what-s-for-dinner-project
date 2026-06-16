@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>What's for dinner</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-white mb-5">
+      <div class="container">
+        <a
+          class="navbar-brand d-flex justify-content-center align-items-center gap-3"
+          href="#"><i
+            class="fa-solid fa-utensils circle text-white d-flex justify-content-center align-items-center "></i>
+          <span> <h4 class="fw-bolder">What's For Dinner</h4>
+            <p class="text-secondary ">Your daily meal inspiration</p>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false"
+          aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul
+            class="navbar-nav ms-auto mb-2 mb-lg-0  fs-5 d-flex justify-content-center align-items-center gap-2">
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="#"><i
+                  class="fa-solid fa-bookmark"></i></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><i
+                  class="fa-solid fa-clock-rotate-left "></i></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"><i class="fa-solid fa-gear "></i></a>
+            </li> <li class="nav-item">
+              <a class="nav-link  " href="#">
+                <img src="./images/avatar-4 (1).jpg" alt
+                  class=" w-100 object-fit-cover rounded-circle img-circle ">
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- ************************************************* -->
+    <section>
+      <div class="container m-auto rounded-4 bg-white">
+        <div class="row ">
+          <div class="col-md-5 ps-0 ">
+            <!-- <div class="h-100"> -->
+            <div class=" position-relative h-100">
+              <img src="./images/meal-1.jfif" alt="pork"
+                class="w-100 h-100 object-fit-cover rounded-start-4 "
+                id="meal-img">
+
+              <div class="reviews position-absolute bg-white rounded-4 p-2">
+                <i class="fa-solid fa-star text-warning ms-2"></i>
+                <span class="text-muted ms-2" id="rate"><span
+                    class="fw-bold text-black me-2">4.7</span>(412
+                  reviews)</span>
+              </div>
+              <div class="details position-absolute bg-white rounded-4 p-3 ">
+                <div class="row">
+                  <div class="col-4">
+                    <div class="text-center">
+                      <i class="fa-solid fa-clock fs-4 "></i>
+                      <p class="small text-muted m-0">Prep Time</p>
+                      <span class="fw-bold" id="prep">15 min</span>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="text-center">
+                      <i class="fa-solid fa-fire-burner fs-4"></i>
+                      <p class="small text-muted m-0">Cook Time</p>
+                      <span class="fw-bold" id="cook">240 min</span>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="text-center">
+                      <i class="fa-solid fa-users fs-4 text-primary"></i>
+                      <p class="small text-muted m-0">Servings</p>
+                      <span class="fw-bold" id="servings">4 people</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- </div> -->
+          </div>
+          <div class="col-md-7 right-side ">
+            <div class="py-5">
+              <div class=" d-flex gap-3">
+                <span
+                  class=" rounded-3 p-3 rect bg-lightgreen d-flex justify-content-center align-items-center fw-bold"
+                  id="meal-level">Easy</span>
+                <span
+                  class="rounded-4 ps-5 pe-5 rect bg-blue d-flex justify-content-center align-items-center fw-bold"
+                  id="meal-cuisine">American</span>
+              </div>
+              <div class="title d-flex justify-content-between ">
+                <div class="info">
+                  <h2 class="fw-bold text-dark mb-1 mt-2" id="meal-title">BBQ
+                    Pulled Pork</h2>
+                  <p class="text-muted mb-4" id="meal-desc">Slow cooked tender
+                    pork in smoky barbecue sauce</p>
+                </div>
+                <div class="info">
+                  <a href><i
+                      class="fa-solid fa-bookmark box-icon bg-orange  p-4 me-2 mb-2"></i></a>
+                  <a href><i
+                      class="fa-solid fa-share-nodes box-icon bg-orange  p-4"></i></a>
+                </div>
+              </div>
+              <div id="extended">
+                <div
+                  class=" d-flex align-items-center gap-3 text-danger  w-100 prepared-time p-2 rounded-3 mb-4">
+                  <i class="fa-solid fa-triangle-exclamation fs-5"></i>
+                  <div>
+                    <span class="fw-bold">Extended Preparation Time</span>
+                    <p class="small">This recipe requires more than 45 minutes
+                      to prepare. Plan accordingly!</p>
+                  </div>
+                </div>
+              </div>
+              <!-- ****************************************************************************************** -->
+              <ul class="nav nav-tabs recipe-tabs d-flex justify-content-around"
+                id="myTab" role="tablist">
+                <li class="nav-item mb-3" role="presentation">
+                  <button class="nav-link active fw-bold " id="ingredients-tab"
+                    data-bs-toggle="tab" data-bs-target="#ingredients-tab-pane"
+                    type="button" role="tab"
+                    aria-controls="ingredients-tab-pane" aria-selected="true"><i
+                      class="fa-solid fa-list-check me-2"></i>Ingredients</button>
+                </li>
+                <li class="nav-item mb-3" role="presentation">
+                  <button class="nav-link fw-bold" id="instructions-tab"
+                    data-bs-toggle="tab" data-bs-target="#instructions-tab-pane"
+                    type="button" role="tab"
+                    aria-controls="instructions-tab-pane"
+                    aria-selected="false"><i
+                      class="fa-solid fa-book-open me-2"></i>Instructions</button>
+                </li>
+                <li class="nav-item mb-3" role="presentation">
+                  <button class="nav-link fw-bold " id="nutrition-tab"
+                    data-bs-toggle="tab" data-bs-target="#nutrition-tab-pane"
+                    type="button" role="tab" aria-controls="nutrition-tab-pane"
+                    aria-selected="false"><i
+                      class="fa-solid fa-chart-pie me-2"></i>Nutrition</button>
+                </li>
+                <li class="nav-item mb-3" role="presentation">
+                  <button class="nav-link fw-bold" id="tips-tab"
+                    data-bs-toggle="tab" data-bs-target="#tips-tab-pane"
+                    type="button" role="tab" aria-controls="tips-tab-pane"
+                    aria-selected="false"><i
+                      class="fa-solid fa-lightbulb me-2"></i>Chef's
+                    Tips</button>
+                </li>
+              </ul>
+              <div class="tab-content mb-3" id="myTabContent">
+                <div class="tab-pane fade show active" id="ingredients-tab-pane"
+                  role="tabpanel" aria-labelledby="ingredients-tab"
+                  tabindex="0">
+                  <div class="content bg-color rounded-4 p-4 m-4 ms-0">
+                    <ul id="ingredients">
+                      <li class="d-flex  gap-3 mb-3">
+                        <span class="box-circle">1</span>
+                        <span>1kg pork shoulder</span>
+                      </li>
+                      <li class="d-flex gap-3 mb-3">
+                        <span class="box-circle">2</span>
+                        <span>1 cup BBQ sauce</span>
+                      </li>
+                      <li class="d-flex gap-3 mb-3">
+                        <span class="box-circle">3</span>
+                        <span>1/2 cup apple cider vinegar</span>
+                      </li>
+                      <li class="d-flex gap-3 mb-3">
+                        <span class="box-circle">4</span>
+                        <span>2 tablespoons brown sugar</span>
+                      </li>
+                      <li class="d-flex  gap-3 mb-3">
+                        <span class="box-circle">5</span>
+                        <span>1 tablespoon paprika</span>
+                      </li>
+                      <li class="d-flex  gap-3 mb-3">
+                        <span class="box-circle">6</span>
+                        <span>1 tablespoon garlic powder</span>
+                      </li>
+                      <li class="d-flex  gap-3 mb-3">
+                        <span class="box-circle">7</span>
+                        <span>Burger buns</span>
+                      </li>
+                      <li class="d-flex  gap-3 mb-3">
+                        <span class="box-circle">8</span>
+                        <span>Coleslaw for serving</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="instructions-tab-pane"
+                  role="tabpanel" aria-labelledby="instructions-tab"
+                  tabindex="0">
+                  <div class=" m-4 ms-0 overflow-y-scroll">
+                    <ul id="instructions">
+                      <li class="d-flex align-items-center gap-3 mb-3">
+                        <span class="box-square">1</span>
+                        <span>Mix paprika, garlic powder, brown sugar, salt and
+                          pepper. Rub all over pork shoulder.</span>
+                      </li>
+                      <li class="d-flex align-items-center gap-3 mb-3">
+                        <span class="box-square">2</span>
+                        <span>Place pork in slow cooker with apple cider vinegar
+                          and 1/2 cup water.</span>
+                      </li>
+                      <li class="d-flex align-items-center gap-3 mb-3">
+                        <span class="box-square">3</span>
+                        <span>Cook on low for 8 hours or high for 4 hours until
+                          meat is very tender.</span>
+                      </li>
+                      <li class="d-flex align-items-center gap-3 mb-3">
+                        <span class="box-square">4</span>
+                        <span>Remove pork and shred with two forks. Discard
+                          excess fat.</span>
+                      </li>
+                      <li class="d-flex align-items-center gap-3 mb-3">
+                        <span class="box-square">5</span>
+                        <span>Return shredded pork to slow cooker, mix with BBQ
+                          sauce.</span>
+                      </li>
+                      <li class="d-flex align-items-center gap-3 mb-3">
+                        <span class="box-square">6</span>
+                        <span>Serve on toasted buns with coleslaw on top.</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="nutrition-tab-pane"
+                  role="tabpanel" aria-labelledby="nutrition-tab" tabindex="0">
+                  <div class="container">
+                    <div class="row gx-4">
+                      <div class="col-md-6 mt-3">
+                        <div
+                          class="d-flex justify-content-between align-items-center nutritional-info rounded-3 p-3 mb-3">
+                          <span class="d-flex gap-1 align-items-center"><i
+                              class="fa-solid fa-fire col-md-4 box-icon bg-orange p-4  fs-5"></i>
+                            <span>Calories</span>
+                          </span>
+                          <span class="fw-bold fs-5" id="calories">620
+                            kcal</span>
+
+                        </div>
+                        <div
+                          class="d-flex justify-content-between align-items-center nutritional-info rounded-3 p-3 mb-3">
+                          <span class="d-flex gap-1 align-items-center"><i
+                              class="fa-solid fa-wheat-awn me-3 box-icon bg-yellow p-4  fs-5"></i>
+                            <span>Carbohydrates</span>
+                          </span>
+                          <span class="fw-bold fs-5" id="carbo">52g</span>
+
+                        </div>
+                        <div
+                          class="d-flex justify-content-between align-items-center nutritional-info rounded-3 p-3 mb-3">
+                          <span class="d-flex gap-1 align-items-center"><i
+                              class="fa-solid fa-seedling me-3 text-success box-icon bg-lightgreen p-4  fs-5"></i>
+                            <span>Fiber</span>
+                          </span>
+                          <span class="fw-bold fs-5" id="fiber">3g</span>
+                        </div>
+                      </div>
+                      <div class="col-md-6 mt-3">
+                        <div
+                          class="d-flex justify-content-between align-items-center nutritional-info rounded-3 p-3 mb-3">
+                          <span class="d-flex gap-1 align-items-center"><i
+                              class="fa-solid fa-dumbbell me-3 box-icon bg-blue p-4  fs-5"></i>
+                            <span>Protein</span>
+                          </span>
+                          <span class="fw-bold fs-5" id="protein">48g</span>
+
+                        </div>
+                        <div
+                          class="d-flex justify-content-between align-items-center nutritional-info rounded-3 p-3 mb-3">
+                          <span class="d-flex gap-1 align-items-center"><i
+                              class="fa-solid fa-droplet me-3 box-icon bg-red p-4  fs-5"></i>
+                            <span>Fat</span>
+                          </span>
+                          <span class="fw-bold fs-5" id="fat">22g</span>
+
+                        </div>
+                        <div
+                          class="d-flex justify-content-between align-items-center nutritional-info rounded-3 p-3 mb-3">
+                          <span class="d-flex gap-1 align-items-center"><i
+                              class="fa-solid fa-cube me-3 box-icon bg-pink p-4  fs-5"></i>
+                            <span>Sodium</span>
+                          </span>
+                          <span class="fw-bold fs-5" id="soduim">1180mg</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="tips-tab-pane" role="tabpanel"
+                  aria-labelledby="tips-tab" tabindex="0">
+                  <div class="container">
+                    <div class="row">
+                      <div class="col-12" " id="tips">
+                        <div class="box-tips p-3 rounded-3 mt-3">
+                          <span><i
+                              class="fa-solid fa-circle-check me-2"></i></span>
+                          <span>Use pork shoulder for best results - it stays
+                            moist</span>
+                        </div>
+                        <div class="box-tips p-3 rounded-3 mt-3">
+                          <span><i
+                              class="fa-solid fa-circle-check me-2"></i></span>
+                          <span>Let pork rest before shredding for juicier
+                            meat</span>
+                        </div>
+                        <div class="box-tips p-3 rounded-3 mt-3">
+                          <span><i
+                              class="fa-solid fa-circle-check me-2"></i></span>
+                          <span>Make your own BBQ sauce for better flavor</span>
+                        </div>
+                        <div class="box-tips p-3 rounded-3 mt-3">
+                          <span><i
+                              class="fa-solid fa-circle-check me-2"></i></span>
+                          <span>Leftovers freeze well for up to 3 months</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="border border-top mb-4"></div>
+              <button id="meal-btn"
+                class="button p-2 rounded-3 text-white fw-bold"
+                onclick="randomRecipe()">
+                <i class="fa-solid fa-arrows-rotate me-2"></i>Try Another Recipe
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+
+  </body>
+</html>
